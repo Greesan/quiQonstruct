@@ -33,3 +33,7 @@ raiconfig.toml
 debug.jsonl
 *.log
 logs/
+
+# Generated output directories
+json_extracted/
+labeled_pdfs/
