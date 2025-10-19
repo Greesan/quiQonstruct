@@ -1,0 +1,28 @@
+[project]
+name = "quiqonstruct"
+version = "0.1.0"
+description = "PDF form field extraction tool for business registration documents"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pymupdf>=1.23.0",
+]
+authors = [
+    {name = "Greesan Gurumurthy", email = "greenduderacecar@gmail.com"}
+]
+license = {text = "MIT"}
+keywords = ["pdf", "forms", "extraction", "business", "registration"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+extract-pdf-fields = "extract_all_fields:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
